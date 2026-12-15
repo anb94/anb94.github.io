@@ -106,10 +106,10 @@ section h2 {
   font-weight: 700;
 }
 
-/* Project names and other h3s: items under a section, not peer sections */
+/* Project names: items under a section (no full-width rule), but heavier than the 14px bold lead-in below */
 section h3 {
-  font-size: 16px;
-  font-weight: 400;
+  font-size: 18px;
+  font-weight: 700;
   border-bottom: none;
   padding-bottom: 0;
   margin-top: 18px;
@@ -135,7 +135,7 @@ section a:hover {
 /* Linked project names should not look like underlined section headers */
 section h3 a {
   text-decoration: none;
-  font-weight: 400;
+  font-weight: 700;
 }
 section h3 a:hover {
   text-decoration: underline;
