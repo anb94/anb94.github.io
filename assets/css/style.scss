@@ -26,13 +26,39 @@ header {
 
 /* Move Logo to the Top */
 header img {
-  order: -1;
+  order: -2;
   max-width: 160px;
-  margin-bottom: 20px;
+  margin-bottom: 8px;
   background: transparent;
   border: none !important;
   box-shadow: none !important;
   border-radius: 0 !important; /* Shows full image without circle crop */
+}
+
+/* ASCII DNA helix under the logo (text frames, not an image) */
+header #helix {
+  order: -1;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 270px;
+  margin: 0 0 16px 0;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #00d4ff;
+  font-family: "DejaVu Sans Mono", "Liberation Mono", Monaco, Consolas, monospace;
+  font-size: 10px;
+  line-height: 1.15;
+  white-space: pre;
+}
+
+@media print, screen and (max-width: 960px) {
+  header #helix {
+    max-width: min(270px, 100%);
+    font-size: clamp(8px, 2.8vw, 10px);
+  }
 }
 
 /* Your Name */
