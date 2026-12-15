@@ -1,6 +1,7 @@
 theme: jekyll-theme-minimal
 title: Adam Bennett
 description: Senior RA at the Hong Kong Genome Institute working across biology and data science on genomic medicine.
+sidebar_description: Senior RA @ HKGI
 logo: /logo.png
 show_downloads: false
 google_analytics:

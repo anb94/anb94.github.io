@@ -15,13 +15,26 @@ My work bridges biology and data science. I am currently working on projects rel
 
 ## 🛠 Projects & Software
 
-### [Canary](https://github.com/anb94/Canary)
-**[Published in BMC Bioinformatics](https://doi.org/10.1186/s12859-022-04822-8).** A singularity-based tool for the semi-automated conversion of MaCH files to PLINK files for GWAS analysis.
+<div class="project-grid">
+  <article class="project-card">
+    <h3><a href="https://github.com/anb94/Canary">Canary</a></h3>
+    <p class="project-label">Published in BMC Bioinformatics</p>
+    <p>A singularity-based tool for the semi-automated conversion of MaCH files to PLINK files for GWAS analysis.</p>
+    <p class="project-links">
+      <a href="https://github.com/anb94/Canary">Code</a>
+      <a href="https://doi.org/10.1186/s12859-022-04822-8">Paper</a>
+    </p>
+  </article>
+  <article class="project-card">
+    <h3><a href="https://github.com/anb94/minimal-rna-seq-tutorial">Minimal RNA-Seq Tutorial</a></h3>
+    <p class="project-label">Educational Resource</p>
+    <p>A streamlined workflow designed for new students. It covers gene-level exploratory analysis and differential expression on lab servers.</p>
+    <p class="project-links">
+      <a href="https://github.com/anb94/minimal-rna-seq-tutorial">Code</a>
+    </p>
+  </article>
+</div>
 
-### [Minimal RNA-Seq Tutorial](https://github.com/anb94/minimal-rna-seq-tutorial)
-**Educational Resource.** A streamlined workflow designed for new students. It covers gene-level exploratory analysis and differential expression on lab servers.
-
----
 ## Blog
 
 <ul>

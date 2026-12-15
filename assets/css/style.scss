@@ -141,3 +141,59 @@ section h3 a:hover {
   text-decoration: underline;
   color: #ffffff !important;
 }
+
+/* Project cards: two columns on desktop, stacked on a narrow screen */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 16px 0 8px;
+  align-items: stretch;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 16px 18px 14px;
+  border: 1px solid #1aa3c9;
+  border-radius: 14px;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+.project-card .project-label {
+  color: #00d4ff !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 10px;
+}
+
+.project-card > p:not(.project-label):not(.project-links) {
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.project-card .project-links {
+  margin: auto 0 0;
+}
+
+.project-card .project-links a {
+  margin-right: 14px;
+  text-decoration: none;
+}
+
+.project-card .project-links a:hover {
+  text-decoration: underline;
+}
+
+@media print, screen and (max-width: 960px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
