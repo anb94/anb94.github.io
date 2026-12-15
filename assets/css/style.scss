@@ -82,12 +82,38 @@ section {
   padding: 40px;
 }
 
-/* Headers */
+/* Headers share the cyan brand color; only section-level titles get the full-width rule */
 section h1, section h2, section h3 {
   color: #00d4ff !important;
+}
+
+/* Section titles (About, Projects, Blog) and post titles */
+section h1, section h2 {
   border-bottom: 1px solid #004e7a;
   padding-bottom: 10px;
   margin-top: 30px;
+}
+
+/* Post title: clearly the article heading, but smaller than the 26px sidebar name */
+section h1 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+section h2 {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* Project names: items under a section (no full-width rule), but heavier than the 14px bold lead-in below */
+section h3 {
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-top: 18px;
+  margin-bottom: 6px;
 }
 
 /* Normal Paragraph Text */
@@ -104,4 +130,14 @@ section a {
 section a:hover {
   color: #ffffff !important;
   text-decoration: none;
+}
+
+/* Linked project names should not look like underlined section headers */
+section h3 a {
+  text-decoration: none;
+  font-weight: 700;
+}
+section h3 a:hover {
+  text-decoration: underline;
+  color: #ffffff !important;
 }
