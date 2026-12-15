@@ -24,24 +24,23 @@ header {
   flex-direction: column;
 }
 
-/* Move Logo to the Top */
+/* Logo first in the sidebar (matches document order) */
 header img {
-  order: -2;
   max-width: 160px;
-  margin-bottom: 8px;
+  margin-bottom: 16px;
   background: transparent;
   border: none !important;
   box-shadow: none !important;
   border-radius: 0 !important; /* Shows full image without circle crop */
 }
 
-/* ASCII DNA helix under the logo (text frames, not an image) */
+/* ASCII DNA helix under the GitHub profile link (text frames, not an image) */
 header #helix {
-  order: -1;
+  align-self: flex-start;
   box-sizing: border-box;
-  width: 100%;
+  width: auto;
   max-width: 270px;
-  margin: 0 0 16px 0;
+  margin: 4px 0 0 0;
   padding: 0;
   overflow: hidden;
   background: transparent;
@@ -52,6 +51,7 @@ header #helix {
   font-size: 10px;
   line-height: 1.15;
   white-space: pre;
+  text-align: left;
 }
 
 @media print, screen and (max-width: 960px) {
